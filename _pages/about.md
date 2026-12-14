@@ -29,6 +29,52 @@ Feel free to reach out if you have any ideas for potential collaboration, or jus
 - *2026.09*: Gave an invited talk at [BAAI](https://event.baai.ac.cn/live/1080) on AISPA and systempromptindex.ai, the world's largest open system prompt database.
 - *2026.08*: AISPA and systempromptindex.ai were reported by [机器之心](https://mp.weixin.qq.com/s/u_yORHB00vSXhzk1_wNHGA).
 
+<span class='anchor' id='projects'></span>
+
+## Selected Projects
+
+### Terminal-Bench
+
+Terminal-Bench evaluates whether AI agents can complete realistic, multi-step tasks in a terminal, from database recovery to security and scientific computing. I authored and validated tasks for Terminal-Bench 2.0 and reviewed eight tasks for 3.0 by running agents, inspecting their trajectories, and checking task designs and verifiers.
+
+[Website](https://www.tbench.ai/) \| [Paper](https://arxiv.org/abs/2601.11868) \| [1.0 Code](https://github.com/harbor-framework/terminal-bench-1) \| [2.0 Code](https://github.com/harbor-framework/terminal-bench-2) \| [3.0 Code](https://github.com/harbor-framework/terminal-bench)
+
+### Harbor Framework
+
+Harbor provides a common task format and execution infrastructure for evaluating different agents across benchmarks. I developed the native Multi-SWE-bench adapter for 1,632 tasks across seven programming languages, validated 1,019 tasks, and contributed compatibility patches and a proposal to make interrupted evaluation runs recover safely.
+
+[Code](https://github.com/harbor-framework/harbor) \| [Task Format](https://docs.harborframework.com/tasks/overview) \| [Multi-SWE-bench Adapter](https://github.com/harbor-framework/harbor/pull/400)
+
+### Harbor-Index
+
+Harbor-Index studies which benchmarks and tasks provide useful, complementary evidence about agent capabilities. As a core contributor, I led a 14-person team studying redundancy and saturation and ran the paper's evaluation suite across ten benchmarks; I now lead the v2.0 adapters track and develop automation for task review, experiments, trajectory analysis, and indexing.
+
+[Website](https://harbor-index.org/) \| [Paper](https://arxiv.org/abs/2609.04298) \| [Code](https://github.com/harbor-framework/harbor-index)
+
+### AISPA & System Prompt Index
+
+AISPA audits the instructions AI products receive across eight user-centric dimensions, including privacy, user agency, and identity transparency. I led the audit of 3,000+ instructions from 88 products and created the System Prompt Index, a public resource of 1,017 prompts from 400+ products, with an audit CLI and GitHub Action for developers.
+
+[Website](https://systempromptindex.ai/) \| [Paper](https://arxiv.org/abs/2607.28617) \| [Code](https://github.com/SystemPromptIndex/SystemPromptIndex)
+
+### Tracking the Evolution of System Prompts
+
+This project studies how agent harnesses assemble instructions from prompts, tool definitions, and runtime settings, and how those systems change over time. Working with Jiaxin Pei, I traced instruction assembly in 188 open-source agent systems and used repository histories to study the evolution of coding-agent harnesses.
+
+*Manuscript in preparation.*
+
+### Personal Agent Simulation & Memory Infrastructure
+
+This project reconstructs personal agents from users' chat histories and supports surveys of agent populations. I designed the memory reconstruction method, which reached 94% of independent reruns' mean answer-similarity score on PersonaMem, and built infrastructure with 1,000+ synthetic personal agents and support for users to connect their own agents.
+
+*Project lead, advised by Alex Pentland and Jiaxin Pei. Manuscript in preparation.*
+
+### QuantitativeFinance-Bench
+
+QuantitativeFinance-Bench evaluates AI agents on executable tasks in quantitative finance, including derivatives pricing, portfolio risk, and backtesting. Our benchmark combines containerized financial workflows with checks for numerical correctness and financial constraints such as no-arbitrage conditions.
+
+[Website](https://qfbench.com/) \| [Code](https://github.com/QF-Bench/QuantitativeFinance-Bench)
+
 ## 📝 Publications 
 
 - [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://www.tbench.ai/)  
@@ -43,7 +89,7 @@ Feel free to reach out if you have any ideas for potential collaboration, or jus
 
 - [AISPA: User-Centric System Prompt Auditing for Large Language Model Applications](https://systempromptindex.ai/)  
   **Xiangning Lin\***, Shenzhe Zhu\*, Shu Yang, et al., Alex Pentland, Jiaxin Pei  
-  **Under review, ACL Rolling Review 2026**  
+  **NAACL 2027 (Committed); NeurIPS 2026 Workshop on Meta-Agents**<br>
   [Website](https://systempromptindex.ai/) \| [Paper](https://arxiv.org/abs/2607.28617) \| [Code](https://github.com/SystemPromptIndex/SystemPromptIndex)
 
 <br>
