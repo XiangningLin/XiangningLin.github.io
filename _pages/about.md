@@ -71,12 +71,14 @@ Harbor provides a common task format and execution infrastructure for evaluating
 ### Harbor-Index
 
 <div class="project-entry">
-<img class="project-thumbnail" src="/images/projects/harbor-index.png" alt="Harbor adapters connecting benchmarks across domains to agents and models" loading="lazy">
+<a href="/images/projects/harbor-index-poster.png" target="_blank" rel="noopener"><img class="project-thumbnail" src="/images/projects/harbor-index-poster.png" alt="Harbor Adapters and Harbor-Index research poster; click to view full size" loading="lazy"></a>
 <div class="project-copy" markdown="1">
 
 Harbor-Index studies which benchmarks and tasks provide useful, complementary evidence about agent capabilities. As a core contributor, I led a 14-person team studying redundancy and saturation and ran the paper's evaluation suite across ten benchmarks; I now lead the v2.0 adapters track and develop automation for task review, experiments, trajectory analysis, and indexing.
 
 [Website](https://harbor-index.org/) \| [Paper](https://arxiv.org/abs/2609.04298) \| [Code](https://github.com/harbor-framework/harbor-index)
+
+[Poster](/images/projects/harbor-index-poster.png) \| [Overview figure](/images/projects/harbor-index.png)
 
 </div>
 </div>
@@ -84,12 +86,14 @@ Harbor-Index studies which benchmarks and tasks provide useful, complementary ev
 ### AISPA & System Prompt Index
 
 <div class="project-entry">
-<img class="project-thumbnail" src="/images/projects/aispa.png" alt="The eight user-centric auditing dimensions of AISPA" loading="lazy">
+<a href="/images/projects/aispa-poster.png" target="_blank" rel="noopener"><img class="project-thumbnail" src="/images/projects/aispa-poster.png" alt="AISPA poster on auditing system prompts; click to view full size" loading="lazy"></a>
 <div class="project-copy" markdown="1">
 
 AISPA audits the instructions AI products receive across eight user-centric dimensions, including privacy, user agency, and identity transparency. I led the audit of 3,000+ instructions from 88 products and created the System Prompt Index, a public resource of 1,017 prompts from 400+ products, with an audit CLI and GitHub Action for developers.
 
 [Website](https://systempromptindex.ai/) \| [Paper](https://arxiv.org/abs/2607.28617) \| [Code](https://github.com/SystemPromptIndex/SystemPromptIndex)
+
+[Poster](/images/projects/aispa-poster.png) \| [Overview figure](/images/projects/aispa.png)
 
 </div>
 </div>
