@@ -36,8 +36,9 @@ Feel free to reach out if you have any ideas for potential collaboration, or jus
 <style>
 .project-entry { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: start; margin: 16px 0 32px; }
 .project-thumbnail { display: block; width: 100%; height: auto; max-height: 210px; object-fit: contain; border: 1px solid #e6e8eb; border-radius: 6px; }
+.project-copy { min-width: 0; }
 .project-copy p:first-child { margin-top: 0; }
-@media (max-width: 700px) { .project-entry { grid-template-columns: 1fr; gap: 16px; } .project-thumbnail { max-width: 480px; max-height: 260px; } }
+@media (max-width: 700px) { .project-entry { grid-template-columns: minmax(0, 1fr); gap: 16px; } .project-thumbnail { max-width: 480px; max-height: 260px; } }
 </style>
 
 
