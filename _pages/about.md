@@ -37,6 +37,7 @@ Feel free to reach out if you have any ideas for potential collaboration, or jus
 .project-entry { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: start; margin: 16px 0 32px; }
 .project-thumbnail { display: block; width: 100%; height: auto; max-height: 210px; object-fit: contain; border: 1px solid #e6e8eb; border-radius: 6px; }
 .project-copy { min-width: 0; }
+.project-copy:only-child { grid-column: 1 / -1; }
 .project-copy p:first-child { margin-top: 0; }
 @media (max-width: 700px) { .project-entry { grid-template-columns: minmax(0, 1fr); gap: 16px; } .project-thumbnail { max-width: 480px; max-height: 260px; } }
 </style>
@@ -45,7 +46,7 @@ Feel free to reach out if you have any ideas for potential collaboration, or jus
 ### Terminal-Bench
 
 <div class="project-entry">
-<img class="project-thumbnail" src="/images/projects/terminal-bench.png" alt="Terminal-Bench task structure, agent execution, and verifier results" loading="lazy">
+<img class="project-thumbnail" src="/images/projects/terminal-bench-ascii.png" alt="Terminal-Bench ASCII logo" loading="lazy">
 <div class="project-copy" markdown="1">
 
 Terminal-Bench evaluates whether AI agents can complete realistic, multi-step tasks in a terminal, from database recovery to security and scientific computing. I authored and validated tasks for Terminal-Bench 2.0 and reviewed eight tasks for 3.0 by running agents, inspecting their trajectories, and checking task designs and verifiers.
@@ -111,18 +112,6 @@ This project studies how agent harnesses assemble instructions from prompts, too
 </div>
 </div>
 
-### Personal Agent Simulation & Memory Infrastructure
-
-<div class="project-entry">
-<div class="project-copy" markdown="1">
-
-This project reconstructs personal agents from users' chat histories and supports surveys of agent populations. I designed the memory reconstruction method, which reached 94% of independent reruns' mean answer-similarity score on PersonaMem, and built infrastructure with 1,000+ synthetic personal agents and support for users to connect their own agents.
-
-*Project lead, advised by Alex Pentland and Jiaxin Pei. Manuscript in preparation.*
-
-</div>
-</div>
-
 ### QuantitativeFinance-Bench
 
 <div class="project-entry">
@@ -152,5 +141,10 @@ QuantitativeFinance-Bench evaluates AI agents on executable tasks in quantitativ
   **Xiangning Lin\***, Shenzhe Zhu\*, Shu Yang, et al., Alex Pentland, Jiaxin Pei  
   **NAACL 2027 (Committed); NeurIPS 2026 Workshop on Meta-Agents**<br>
   [Website](https://systempromptindex.ai/) \| [Paper](https://arxiv.org/abs/2607.28617) \| [Code](https://github.com/SystemPromptIndex/SystemPromptIndex)
+
+- [QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks](https://qfbench.com/)<br>
+  Zhikang Dong, Zeyu Cao, Ke Bai, Jessica Zhao, **Xiangning Lin**, et al.<br>
+  **NeurIPS 2026 Agenthon Workshop**<br>
+  [Website](https://qfbench.com/) \| [Paper](https://qfbench.com/qfbench_paper_v0.pdf) \| [Code](https://github.com/QF-Bench/QuantitativeFinance-Bench)
 
 <br>
