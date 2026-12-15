@@ -71,7 +71,7 @@ Harbor provides a common task format and execution infrastructure for evaluating
 ### Harbor-Index
 
 <div class="project-entry">
-<a href="/images/projects/harbor-index-poster.png" target="_blank" rel="noopener"><img class="project-thumbnail" src="/images/projects/harbor-index-poster.png" alt="Harbor Adapters and Harbor-Index research poster; click to view full size" loading="lazy"></a>
+<a href="/images/projects/harbor-index.png" target="_blank" rel="noopener"><img class="project-thumbnail" src="/images/projects/harbor-index.png" alt="Harbor adapters connect 54 benchmarks across diverse domains to agents and models" loading="lazy"></a>
 <div class="project-copy" markdown="1">
 
 Harbor-Index studies which benchmarks and tasks provide useful, complementary evidence about agent capabilities. As a core contributor, I led a 14-person team studying redundancy and saturation and ran the paper's evaluation suite across ten benchmarks; I now lead the v2.0 adapters track and develop automation for task review, experiments, trajectory analysis, and indexing.
