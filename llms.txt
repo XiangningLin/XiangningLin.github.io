@@ -1,6 +1,6 @@
 # Xiangning Lin
 
-> Researcher at Stanford HAI working on AI accountability, trustworthy agents and agent evaluation. First author of AISPA, a user-centric framework for auditing the system prompts of commercial AI products; co-creator of systempromptindex.ai, the largest open library of system prompts; contributor to Terminal-Bench and Harbor-Index.
+> Researcher at Stanford HAI working on AI accountability, trustworthy agents and agent evaluation. First author of AISPA, a user-centric framework for auditing the system prompts of commercial AI products; creator of systempromptindex.ai, the largest open library of system prompts; contributor to Terminal-Bench and Harbor-Index.
 
 ## Publications
 - [AISPA: User-Centric System Prompt Auditing for Large Language Model Applications](https://arxiv.org/abs/2607.28617): audits the system prompts of 88 commercial AI products along eight user-protection dimensions. Website: https://systempromptindex.ai/

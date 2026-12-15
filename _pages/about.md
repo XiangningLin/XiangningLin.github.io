@@ -12,13 +12,13 @@ redirect_from:
 
 # Xiangning Lin
 
-<p style="color: red; font-weight: bold;">I am actively looking for 27 Fall CS PhD position. I am always open to collaborate, feel free to drop me an email.</p>
+<p style="color: red; font-weight: bold;">I am looking for a PhD position starting in Fall 2027. I welcome collaborations, so feel free to email me.</p>
 
 My research interests lie in **AI accountability**, **trustworthy agents**, and **agent evaluation**.
 
-I am fortunate to collaborate with [Dr. Jiaxin Pei](https://jiaxin-pei.github.io/) at Stanford HAI and [Prof. Alex Pentland](https://www.media.mit.edu/people/sandy/overview/) on system prompt auditing, and to contribute to the [Terminal-Bench](https://www.tbench.ai/) community on agent benchmarking.
+I am fortunate to collaborate with [Dr. Jiaxin Pei](https://jiaxin-pei.github.io/) at Stanford HAI and [Prof. Alex Pentland](https://www.media.mit.edu/people/sandy/overview/) on system prompt auditing. I also contribute to the [Terminal-Bench](https://www.tbench.ai/) community, advised by [Prof. Ludwig Schmidt](https://people.csail.mit.edu/ludwigs/).
 
-I am the co-founder of [systempromptindex.ai](https://systempromptindex.ai/), the largest system prompt library in the world.
+I am the creator of [systempromptindex.ai](https://systempromptindex.ai/), the largest system prompt library in the world.
 
 Feel free to reach out if you have any ideas for potential collaboration, or just feel like having a casual chat!
 
@@ -114,7 +114,6 @@ This project studies how agent harnesses assemble instructions from prompts, too
 ### Personal Agent Simulation & Memory Infrastructure
 
 <div class="project-entry">
-<img class="project-thumbnail" src="/images/projects/personal-agents.png" alt="PersonaMem answer similarity scores for independent reruns, reconstructed memories, and agents without memory" loading="lazy">
 <div class="project-copy" markdown="1">
 
 This project reconstructs personal agents from users' chat histories and supports surveys of agent populations. I designed the memory reconstruction method, which reached 94% of independent reruns' mean answer-similarity score on PersonaMem, and built infrastructure with 1,000+ synthetic personal agents and support for users to connect their own agents.
@@ -127,7 +126,7 @@ This project reconstructs personal agents from users' chat histories and support
 ### QuantitativeFinance-Bench
 
 <div class="project-entry">
-<img class="project-thumbnail" src="/images/projects/quantitative-finance.png" alt="QuantitativeFinance-Bench model results comparing agentic and single-call evaluation" loading="lazy">
+<a class="project-thumbnail" href="/images/projects/qf-review.png" target="_blank" rel="noopener"><img style="width:100%;height:auto;display:block" src="/images/projects/qf-review.png" alt="QF-Bench task quality assurance pipeline, Figure 2" loading="lazy" /></a>
 <div class="project-copy" markdown="1">
 
 QuantitativeFinance-Bench evaluates AI agents on executable tasks in quantitative finance, including derivatives pricing, portfolio risk, and backtesting. Our benchmark combines containerized financial workflows with checks for numerical correctness and financial constraints such as no-arbitrage conditions.
